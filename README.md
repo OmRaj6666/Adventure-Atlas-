@@ -20,6 +20,10 @@ The app is designed for quick local discovery: open it, allow location access, r
 | --- | --- |
 | ![Adventure Atlas light mode screenshot](Docs/Media/app-preview-light.png) | ![Adventure Atlas dark mode screenshot](Docs/Media/app-preview-dark.png) |
 
+### Light Theme
+
+![Adventure Atlas light theme screenshot](Docs/Media/app-working-light.png)
+
 ## Highlights
 
 | Area | Details |
